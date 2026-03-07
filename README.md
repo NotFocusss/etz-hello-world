@@ -1,24 +1,17 @@
-# README
+# ETZ Junior Developer Technical Task
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Overview
+This project is a simple Ruby on Rails web application created for the ETZ Junior Software Developer Apprenticeship technical task.
 
-Things you may want to cover:
+The application displays a "Hello World" page when opened in a browser.
 
-* Ruby version
+## Technologies Used
+- Ruby
+- Ruby on Rails
+- HTML / ERB
 
-* System dependencies
+## How to Run
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+1. Clone the repository
+2. Navigate to the project folder
+3. Install dependencies
